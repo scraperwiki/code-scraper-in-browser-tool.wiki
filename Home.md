@@ -10,3 +10,4 @@ You can run them using the "Code in your browser" tool on [ScraperWiki's new pla
 * [[CSV reading guide (Python)]]
 * [[Excel reading guide (Python)]]
 * [[HTML parsing guide (Python)]]
+* [[Dates and times guide (Python)]]
