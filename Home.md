@@ -9,3 +9,4 @@ You can run them using the "Code in your browser" tool on [ScraperWiki's new pla
 * [[First scraper tutorial (Python)]]
 * [[CSV reading guide (Python)]]
 * [[Excel reading guide (Python)]]
+* [[HTML parsing guide (Python)]]
