@@ -1,4 +1,10 @@
-These scraping tutorials use the "Code in your browser" tool on [ScraperWiki's new platform](https://beta.scraperwiki.com) to show you how to write code to extract structured data from websites.
+## About these tutorials
+
+These tutorials show you how to write code to extract structured data from websites.
+
+You can run them using the "Code in your browser" tool on [ScraperWiki's new platform](https://beta.scraperwiki.com). Alternatively, run them on your own computer by installing the `scraperwiki` Python package first.
+
+## Tutorials
 
 * [[First scraper tutorial (Python)]]
 * [[CSV reading guide (Python)]]
