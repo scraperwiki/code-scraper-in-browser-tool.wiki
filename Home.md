@@ -1,1 +1,1 @@
-Welcome to the code-scraper-in-browser-tool wiki!
+[[First scraper tutorial (Python)]]
