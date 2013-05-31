@@ -64,14 +64,14 @@ Replace <var>print data</var> in the lxml loop with this save command
 (make sure you keep it indented with spaces at the start like this):
 
 ```sql
-        scraperwiki.sqlite.save(unique_keys=['country'], data=data)
+        scraperwiki.sql.save(unique_keys=['country'], data=data)
 ```
 
 The unique keys (just country in this case) identify each piece of data.
 When the scraper runs again, existing data with the same values for the
 unique keys is replaced.
 
-Go to the "View in a table" tool to see the data loading in.  Wait until it has finished.
+Go to the "View in a table" tool to see the data loading in (you'll need to keep reloading the page). Notice that the code keeps running in the background, even when you're not in the "Code in your browser" tool. Wait until it has finished.
 
 ## 5. Getting the data out again
 
@@ -91,4 +91,4 @@ the most years at school.
 ## What next?
 
 If you have a scraper you want to write, and feel ready, then get going.
-Otherwise [try the other tutorials](../).
+Otherwise [try the other tutorials](Home).
