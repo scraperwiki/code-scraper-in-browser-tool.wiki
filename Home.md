@@ -14,4 +14,4 @@ You can run them using the "Code in your browser" tool on [ScraperWiki's new pla
 
 ## Classic tutorials
 
-The original versions of these tutorials are [currently still available](https://scraperwiki.com/docs/python/). If you miss any, please do add them to this wiki. The [Html2MarkDown](http://html2markdown.com/) tool is useful for converting them.
+The original versions of these tutorials are [currently still available](https://scraperwiki.com/docs/python/). If you miss any, please do add them to this wiki. The [Html2MarkDown](http://html2markdown.com/) site is useful for converting them.
