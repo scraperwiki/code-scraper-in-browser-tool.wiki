@@ -59,7 +59,7 @@ data = {
     'birth_datetime' : birth_datetime,
     'birth_date' : birth_datetime.date()
 }
-scraperwiki.sqlite.save(unique_keys=['name'], data=data)
+scraperwiki.sql.save(unique_keys=['name'], data=data)
 ```
 
 Times are saved as UTC, as SQLite doesn't parse explicit timezones.
