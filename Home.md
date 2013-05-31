@@ -1,2 +1,2 @@
-[[First scraper tutorial (Python)]]
-[[CSV reading guide (Python)]]
+* [[First scraper tutorial (Python)]]
+* [[CSV reading guide (Python)]]
