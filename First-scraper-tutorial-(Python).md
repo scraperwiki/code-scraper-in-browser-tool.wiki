@@ -8,9 +8,7 @@ in school in different countries from
 [this page](http://web.archive.org/web/20110514112442/http://unstats.un.org/unsd/demographic/products/socind/education.htm), which was once on a UN site
 but has since been replaced with an [Excel spreadsheet](http://unstats.un.org/unsd/demographic/products/socind/education.htm).
 
-Go to the [new ScraperWiki site](https://beta.scraperwiki.com) and register.
-
-Create a dataset, choose the "Code in your browser" tool, then choose Python as the language. You&rsquo;ll get a web based code editor.
+Go to the [new ScraperWiki site](https://beta.scraperwiki.com) and register. Create a dataset, choose the "Code in your browser" tool, then choose Python as the language. You&rsquo;ll get a web based code editor.
 
 Put in a few lines of code to show it runs, and click the &ldquo;Run&rdquo; button or type Ctrl+Return.
 
