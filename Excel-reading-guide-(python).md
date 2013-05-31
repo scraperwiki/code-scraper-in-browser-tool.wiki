@@ -1,4 +1,4 @@
-      	Microsoft Excel spreadsheet files can contain lots of data in cells, formulae,
+Microsoft Excel spreadsheet files can contain lots of data in cells, formulae,
 notes and so on.
 
 For more details, read the  [xlrd documentation](https://secure.simplistix.co.uk/svn/xlrd/trunk/xlrd/doc/xlrd.html).
