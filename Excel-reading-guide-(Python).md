@@ -91,7 +91,7 @@ for rownumber in range(4, sheet.nrows):
 
     # only save if it is a full row (rather than a blank line or a note)
     if data['DATE'] != None and data['FLEET NO'] != None:
-        scraperwiki.sqlite.save(unique_keys=['rownumber'], data=data)
+        scraperwiki.sql.save(unique_keys=['rownumber'], data=data)
 ```
 
 ## Bad dates
