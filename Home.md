@@ -1,5 +1,4 @@
 # Coding scrapers in your browser
-
 ## About these tutorials
 
 These tutorials show you how to write code to extract structured data from websites.
