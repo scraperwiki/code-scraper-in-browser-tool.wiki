@@ -1,5 +1,9 @@
 # Coding scrapers in your browser
 
+## Code in browser tool documentation
+
+* [[Frequently Asked Questions]]
+
 ## Scraping tutorials
 
 These tutorials show you how to write code to extract structured data from websites.
