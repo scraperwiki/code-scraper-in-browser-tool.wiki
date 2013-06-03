@@ -1,22 +1,26 @@
+## Does the code carry on running if I close my browser window?
 
-## Run in the background?
+Yes. The run is not attached to your browser, it carries on in the background on the server until it finishes, or you stop it. Only one copy of your script can be running at a time. If you happen to log in while a scheduled run is happening, you'll be able to see it taking place.
 
+## How do I see the output of a scheduled run?
 
-## Why does my script's output sometimes not appear?
+Simply go to the "Code in your browser" tool and the output of the last time the script was run is in the console at the bottom. This applies whether it was run by hand or scheduled.
+
+## Why does the start of my script's output sometimes not appear?
 
 Only the last 10,000 lines are shown. This is to speed up how quickly it is shown. You can find the full log files in the file `logs/out` if you SSH into the "Code in your browser" tool.
 
-## How do I edit the code via SSH?
+## How do I edit the code using vim or Emacs?
 
 First, SSH into the "Code in your browser" tool. You can do that from the cog settings menu for the tool. If this is the first time you've SSHd into ScraperWiki, follow the instructions to set up your keys.
 
-Then you can use normal shell commands to browse round the tool. Your code is in the `code` directory in the file `scraper`. 
+Then you can use normal shell commands to browse round the tool. Your code is in the `code` directory in the file `scraper`. You can use any tool to edit the file, remember to reload in the browser editor afterwards though!
 
-For more information see the [Develop on the box](https://beta.scraperwiki.com/help/developer/#tools-develop-remotely) section of the Developer Docs.
+For more information about using SSH see the [Develop on the box](https://beta.scraperwiki.com/help/developer/#tools-develop-remotely) section of the Developer Docs.
 
-## Help, I lost some of my work!
+## Can I get to an old version of my script?
 
-Your code is all saved in a local git repository, automatically committed to each time you ran it. You'll need to SSH in and use the command line. 
+Your code is all saved in a local git repository, automatically committed to each time you ran it. You'll need to SSH in and use the command line to access it, or ask ScraperWiki support for help.
 
 ```sh
 $ cd code
@@ -24,3 +28,4 @@ $ git log
 ```
 
 You can, if you know how to use git, add a remote and push that repository to github or similar.
+
