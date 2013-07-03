@@ -1,4 +1,3 @@
-# Coding scrapers in your browser
 ## Code in browser tool documentation
 * [[Frequently Asked Questions]]
 
