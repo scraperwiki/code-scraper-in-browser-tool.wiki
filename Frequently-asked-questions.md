@@ -2,6 +2,10 @@
 
 Yes. The run is not attached to your browser, it carries on in the background on the server until it finishes, or you stop it. Only one copy of your script can be running at a time. If you happen to log in while a scheduled run is happening, you'll be able to see it taking place.
 
+## How do I stop a running scraper?
+
+Press the "Running..." button again.
+
 ## How do I see the output of a scheduled run?
 
 Simply go to the "Code in your browser" tool and the output of the last time the script was run is in the console at the bottom. This applies whether it was run by hand or scheduled.
