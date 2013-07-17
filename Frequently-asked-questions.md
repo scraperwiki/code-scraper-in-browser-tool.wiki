@@ -6,6 +6,10 @@ Yes. The run is not attached to your browser, it carries on in the background on
 
 Simply go to the "Code in your browser" tool and the output of the last time the script was run is in the console at the bottom. This applies whether it was run by hand or scheduled.
 
+## How are errors reported?
+
+When your script exits without an error (i.e. exit code 0), the "Code in your browser" tool sets the ScraperWiki dataset status to "ok". If it exits with an error (if there's an exception, or otherwise a non-zero exit code) then it sets the status to "error". This status is shown on your data hub home page on the dataset.
+
 ## Why does the start of my script's output sometimes not appear?
 
 Only the last 10,000 lines are shown. This is to speed up how quickly it is shown. You can find the full log files in the file `logs/out` if you SSH into the "Code in your browser" tool.
