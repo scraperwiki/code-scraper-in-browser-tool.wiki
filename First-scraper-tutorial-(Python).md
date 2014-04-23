@@ -57,17 +57,17 @@ So here what happens. In this second block of code, we just imported the lxml py
 - td - html tag for "table data"
 - div - a section of a html page than can be identified with ids or classes. 
 
-Loop that starts in third line and goes throug all <tr> elements which are defined in root.cssselect. The bits of code like <var>div</var> and <var>td</var> are CSS selectors, just like
+Loop that starts in third line and goes throug all "<tr>" elements which are defined in root.cssselect. The bits of code like <var>div</var> and <var>td</var> are CSS selectors, just like
 those used to style HTML. Here we use them to select all the table rows. And then, for
 each of those rows, we select the individual cells, and if there are 12 of them (ie: we
 are in the main table body, rather than in one of the header rows), we extract the country
 name and schooling statistic.
 
-Then we define "tds" which is an array that is there to select all td elements in each table row. 
+Then we define "tds" which is an array that is there to select all "<td>" elements in each table row. 
 
-The query is narrowed by the "if" statement and tells the program to look for the table which has 12 columns. In the page it does not have that number but in the source code there are some empty <td> tags.
+The query is narrowed by the "if" statement and tells the program to look for the table which has 12 columns. In the page it does not have that number but in the source code there are some empty "<td>" tags.
 
-So data is defined in order to make the code extract elements in the tds array. As an array starts in the number 0, the program will extract data from the very first <td> element in table. 
+So data is defined in order to make the code extract elements in the tds array. As an array starts in the number 0, the program will extract data from the very first "<td>" element in table. 
 
 ## 4. Saving to the ScraperWiki datastore
 
