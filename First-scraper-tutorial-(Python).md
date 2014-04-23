@@ -24,13 +24,14 @@ The code runs on ScraperWiki's servers. You can see any output you printed in th
 ## 2. Download HTML from the web
 
 You can use any normal Python library to crawl the web, such as urllib2 or Mechanize. 
-There is also a simple built in [ScraperWiki library](https://github.com/scraperwiki/scraperwiki-python "ScraperWiki function") which may be easier to use.
+There is also a simple built in [ScraperWiki library](https://github.com/scraperwiki/scraperwiki-python "ScraperWiki function") which may be easier to use. The url we are about to scrape is hosted on the Web Archive. 
 
 ```python
 import scraperwiki
 html = scraperwiki.scrape("http://web.archive.org/web/20110514112442/http://unstats.un.org/unsd/demographic/products/socind/education.htm")
 print html
 ```
+The code can be explained as follow. The very first line imports scraperwiki library, which informs the program to open the url. Second line scrapes the content of the html source in the page. It then prints the html so you can be sure you have access to all information you need. 
 
 ## 3. Parsing the HTML to get your content
 
@@ -49,11 +50,24 @@ for tr in root.cssselect("div[align='left'] tr"):
         print data
 ```
 
-The bits of code like <var>div</var> and <var>td</var> are CSS selectors, just like
+So here what happens. In this second block of code, we just imported the lxml python library that scrapes. This reads the html. In second line root is defined. In the sequence comes the loop. This loops looks for all tr table elements in html. It is important to understand basic html structure to follow this lines. For the purpose of this tutorial:
+
+- Html code introduces a table on an html page; 
+- tr - html tag for "table row"
+- td - html tag for "table data"
+- div - a section of a html page than can be identified with ids or classes. 
+
+Loop that starts in third line goes throug all tr elements which are defined in root.cssselect. The bits of code like <var>div</var> and <var>td</var> are CSS selectors, just like
 those used to style HTML. Here we use them to select all the table rows. And then, for
 each of those rows, we select the individual cells, and if there are 12 of them (ie: we
 are in the main table body, rather than in one of the header rows), we extract the country
 name and schooling statistic.
+
+Then we define "tds" which is an array that is there to select all td elements in each table row. 
+
+The query is narrowed by the "if" statement and tells the program to look for the table which has 12 columns. In the page it does not have that number but in the source code there are some empty <td> tags.
+
+So data is defined in order to make the code extract elements in the tds array. As an array starts in the number 0, the program will extract data from the very first <td> element in table. 
 
 ## 4. Saving to the ScraperWiki datastore
 
