@@ -57,7 +57,7 @@ So here what happens. In this second block of code, we just imported the lxml py
 - td - html tag for "table data"
 - div - a section of a html page than can be identified with ids or classes. 
 
-Loop that starts in third line goes throug all tr elements which are defined in root.cssselect. The bits of code like <var>div</var> and <var>td</var> are CSS selectors, just like
+Loop that starts in third line and goes throug all <tr> elements which are defined in root.cssselect. The bits of code like <var>div</var> and <var>td</var> are CSS selectors, just like
 those used to style HTML. Here we use them to select all the table rows. And then, for
 each of those rows, we select the individual cells, and if there are 12 of them (ie: we
 are in the main table body, rather than in one of the header rows), we extract the country
