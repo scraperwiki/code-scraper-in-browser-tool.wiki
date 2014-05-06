@@ -33,3 +33,6 @@ $ git log
 
 You can, if you know how to use git, add a remote and push that repository to github or similar.
 
+## Where can I ask more questions?
+
+Best place is on the <a href="https://groups.google.com/forum/#!forum/scraperwiki">ScraperWiki Google Group</a>.
