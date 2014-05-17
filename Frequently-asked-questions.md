@@ -6,6 +6,10 @@ Yes. The run is not attached to your browser, it carries on in the background on
 
 Simply go to the "Code in your browser" tool and the output of the last time the script was run is in the console at the bottom. This applies whether it was run by hand or scheduled.
 
+## Can my script run forever?
+
+No, they're limited to an hour. You shouldn't need that long though! Write your scripts so that when they restart they get more data, rather than doing work they've already done. Then schedule them to run again every day or hour.
+
 ## Why does the start of my script's output sometimes not appear?
 
 Only the last 10,000 lines are shown. This is to speed up how quickly it is shown. You can find the full log files in the file `logs/out` if you SSH into the "Code in your browser" tool.
