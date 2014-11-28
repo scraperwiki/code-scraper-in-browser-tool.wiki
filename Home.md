@@ -1,5 +1,10 @@
-## Code in browser tool documentation
-* [[Frequently Asked Questions]]
+# Code in browser tool documentation
+
+## General help
+
+If you're completely new to writing scrapers, we recomend [Scraping for Journalists by Paul Bradshaw](https://leanpub.com/scrapingforjournalists) - even if you're not a journalist! The later chapters cover ScraperWiki.
+
+[[Frequently Asked Questions]]
 
 ## Scraping tutorials
 
