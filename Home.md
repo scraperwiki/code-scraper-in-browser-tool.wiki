@@ -4,7 +4,7 @@
 
 [Scraping for Journalists by Paul Bradshaw](https://leanpub.com/scrapingforjournalists) - we recommend this ebook for beginners, even if you're not a journalist! The later chapters cover ScraperWiki.
 
-[[Frequently Asked Questions]] - general help about the "code in your browser" tool.
+[[Frequently Asked Questions]] - if you have specific "how to" questions about the "code in your browser" editor and how it runs scripts, or you got an error message.
 
 [ScraperWiki Google Group](https://groups.google.com/forum/#!forum/scraperwiki) - lots of really good scraper coders on on this public email list. It's a great place to ask any questions about scraping!
 
