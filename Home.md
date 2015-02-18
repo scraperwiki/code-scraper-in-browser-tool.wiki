@@ -8,6 +8,8 @@
 
 [ScraperWiki Google Group](https://groups.google.com/forum/#!forum/scraperwiki) - lots of really good scraper coders on on this public email list. It's a great place to ask any questions about scraping!
 
+[Introduction to Web (and data!) Scraping with Python](https://www.youtube.com/watch?v=p1iX0uxM1w8) - thorough Python video tutorial with plenty of worked examples.
+
 ## Scraping tutorials
 
 These tutorials show you how to write code to extract structured data from websites.
