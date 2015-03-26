@@ -37,6 +37,24 @@ $ git log
 
 You can, if you know how to use git, add a remote and push that repository to github or similar.
 
+## How do I install Python packages?
+
+Easiest way is:
+
+1. SSH into the box.
+2. Install the package locally: `pip install --user <packagename>`
+
+## How do I install R packages?
+
+1. SSH into the box.
+2. Run R by entering the command `R` 
+3. In R, enter the command: `install.packages('package_name_that_you_want_to_install`)` substituting in the name of the package you want to install.
+4. R will prompt you with the warning: `'lib = "/usr/local/lib/R/site-library"' is not writable` and ask you if you want to use a personal library. Enter `y` to use a personal library.
+5. Enter `y` when R asks you if you want to create a personal library to install packages into.
+6. Choose a CRAN mirror: it doesn't matter too much which you pick. The package will then install.
+
+Alternatively, before running R, you can SSH into the box, create a `.Renviron` file in `/home` that contains the line `R_LIBS=/home/r_packages` and just do steps 2, 3 and 6 above. (This way, you've already specified that you want to use a personal library.)
+
 ## Where can I ask more questions?
 
 Best place is on the <a href="https://groups.google.com/forum/#!forum/scraperwiki">ScraperWiki Google Group</a>.
